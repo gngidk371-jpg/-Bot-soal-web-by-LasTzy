@@ -4,7 +4,7 @@ import requests
 app = Flask(__name__)
 
 # --- GANTI PAKE API KEY GROQ LO ---
-GROQ_API_KEY = "ISI_API_KEY_GROQ_YANG_Gsk_"
+GROQ_API_KEY = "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"
 
 def tanya_ai(soal):
     url = "https://api.groq.com/openai/v1/chat/completions"
